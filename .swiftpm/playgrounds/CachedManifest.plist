@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CachedManifest</key>
+	<dict>
+		<key>manifestData</key>
+		<data>
+		eyJkZXBlbmRlbmNpZXMiOltdLCJkaXNwbGF5TmFtZSI6IlNvbGFjZSIsInBh
+		Y2thZ2VLaW5kIjp7InJvb3QiOnt9fSwicGxhdGZvcm1zIjpbeyJvcHRpb25z
+		IjpbXSwicGxhdGZvcm1OYW1lIjoiaW9zIiwidmVyc2lvbiI6IjE3LjYifV0s
+		InByb2R1Y3RzIjpbeyJuYW1lIjoiU29sYWNlIiwic2V0dGluZ3MiOlt7ImJ1
+		bmRsZUlkZW50aWZpZXIiOlsiY29tLnJlaGFuc2FuYWRpLlNvbGFjZSJdfSx7
+		InRlYW1JZGVudGlmaWVyIjpbIlZBOUQ2WFAzNTQiXX0seyJkaXNwbGF5VmVy
+		c2lvbiI6WyIxLjAiXX0seyJidW5kbGVWZXJzaW9uIjpbIjEiXX0seyJpT1NB
+		cHBJbmZvIjpbeyJhY2NlbnRDb2xvciI6eyJhc3NldCI6eyJuYW1lIjoiQWNj
+		ZW50Q29sb3IifX0sImFwcEljb24iOnsiYXNzZXQiOnsibmFtZSI6IkFwcElj
+		b24ifX0sImNhcGFiaWxpdGllcyI6W3sicHVycG9zZSI6ImNhbWVyYSIsInB1
+		cnBvc2VTdHJpbmciOiJTb2xhY2UgdXNlcyB0aGUgY2FtZXJhIG9ubHkgdG8g
+		ZXN0aW1hdGUgYW1iaWVudCBsaWdodCBmb3Igc3VubGlnaHQgZ3VpZGFuY2Uu
+		IE5vIHBob3RvcyBvciB2aWRlb3MgYXJlIGNhcHR1cmVkIG9yIHN0b3JlZC4i
+		fV0sInN1cHBvcnRlZERldmljZUZhbWlsaWVzIjpbInBhZCIsInBob25lIl0s
+		InN1cHBvcnRlZEludGVyZmFjZU9yaWVudGF0aW9ucyI6W3sicG9ydHJhaXQi
+		Ont9fSx7ImxhbmRzY2FwZUxlZnQiOnt9fSx7ImxhbmRzY2FwZVJpZ2h0Ijp7
+		fX0seyJwb3J0cmFpdFVwc2lkZURvd24iOnsiY29uZGl0aW9uIjp7ImRldmlj
+		ZUZhbWlsaWVzIjpbInBhZCJdfX19XX1dfV0sInRhcmdldHMiOlsiQXBwIl0s
+		InR5cGUiOnsiZXhlY3V0YWJsZSI6bnVsbH19XSwidGFyZ2V0TWFwIjp7IkFw
+		cCI6eyJkZXBlbmRlbmNpZXMiOltdLCJleGNsdWRlIjpbXSwibmFtZSI6IkFw
+		cCIsInBhY2thZ2VBY2Nlc3MiOnRydWUsInBhdGgiOiJTb3VyY2VzIiwicmVz
+		b3VyY2VzIjpbeyJwYXRoIjoiQXBwXC9Tb3VuZCIsInJ1bGUiOnsicHJvY2Vz
+		cyI6e319fSx7InBhdGgiOiJBc3NldHMueGNhc3NldHMiLCJydWxlIjp7InBy
+		b2Nlc3MiOnt9fX1dLCJzZXR0aW5ncyI6W10sInR5cGUiOiJleGVjdXRhYmxl
+		In19LCJ0YXJnZXRzIjpbeyJkZXBlbmRlbmNpZXMiOltdLCJleGNsdWRlIjpb
+		XSwibmFtZSI6IkFwcCIsInBhY2thZ2VBY2Nlc3MiOnRydWUsInBhdGgiOiJT
+		b3VyY2VzIiwicmVzb3VyY2VzIjpbeyJwYXRoIjoiQXBwXC9Tb3VuZCIsInJ1
+		bGUiOnsicHJvY2VzcyI6e319fSx7InBhdGgiOiJBc3NldHMueGNhc3NldHMi
+		LCJydWxlIjp7InByb2Nlc3MiOnt9fX1dLCJzZXR0aW5ncyI6W10sInR5cGUi
+		OiJleGVjdXRhYmxlIn1dLCJ0b29sc1ZlcnNpb24iOnsiX3ZlcnNpb24iOiI1
+		LjkuMCJ9fQ==
+		</data>
+		<key>manifestHash</key>
+		<data>
+		axyVvKy3R0P2Zimp5MKLWq3yo4cywP8EDaxbhQoqexM=
+		</data>
+		<key>schemaVersion</key>
+		<integer>4</integer>
+		<key>swiftPMVersionString</key>
+		<string>6.0.2-dev</string>
+	</dict>
+</dict>
+</plist>
